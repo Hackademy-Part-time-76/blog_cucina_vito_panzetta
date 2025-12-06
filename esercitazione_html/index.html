@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutti pazzi per la cucina</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./corsi_di_cucina.html">Corsi di cucina</a></li>
+            <li><a href="./ricette.html">Ricette</a></li>
+        </ul>
+    </nav>
+
+    <!-- INIZIO INTESTAZIONE -->
+    <header>
+        <h1 style="color: rgb(128, 12, 12); font-size: 60px; background-color: beige;">TUTTI PAZZI PER LA CUCINA</h1>
+        <img src="./media/download.jpeg" alt="immagine di cibi diversi">
+    </header>
+    <!-- FINE INTESTAZIONE -->
+
+    <main>
+
+        <!-- INIZIO SECTION -->
+        <section>
+
+            <h2 class="text-red">Piatti tipici della regione Puglia</h2>
+
+            <article>
+
+                <h3 id="text-yellow">Orecchiette con cime di rapa</h3>
+
+                <a href="https://ricette.giallozafferano.it/Orecchiette-con-le-cime-di-rapa.html">
+                    <img src="./media/orecchiette con cime di rapa.jpg" alt="immagine piatto di orecchiette con cime di rapa">
+                </a>
+
+                <p>
+                    Probabilmente il piatto pugliese più iconico, 
+                    servito con le cime di rapa e spesso arricchito 
+                    con acciughe e peperoncino.
+                </p>
+
+                <div>
+                    <h4>INGREDIENTI</h4>
+
+                    <ul>
+                        <li>Cime di rapa 1 kg</li>
+                        <li>Pangrattato 50 g</li>
+                        <li>Sale fino q.b.</li>
+                        <li>Aglio 1 spicchio</li>
+                        <li>Acciughe sott'olio 3 filetti</li>
+                        <li>Olio extravergine d'oliva 30 g</li>
+                        <li>Acqua tiepida 100 g</li>
+                        <li>Semola di grano duro rimacinata 200 g</li>
+                        <li>Sale fino q.b.</li>
+                    </ul>
+                </div>
+
+            </article>
+
+            <article>
+
+                <h3>Brasciole al sugo</h3>
+
+                <p>
+                    Involtini di carne ripieni di pecorino e aglio, 
+                    cotti lentamente nel sugo di pomodoro.
+                </p>
+
+                <a href="https://blog.giallozafferano.it/piovonoricette/braciole-al-sugo-pugliesi/">
+                    <img src="./media/braciole al sugo.jpeg" alt="immagine piatto di brasciole al sugo">
+                </a>
+
+                <div>
+                    <h4>INGREDIENTI</h4>
+                    <p>Per le braciole:</p>
+
+                    <ul>
+                        <li>8 fette di carne bovina (cappello del prete, paletta, copertina)</li>
+                        <li>8 fette di pancetta (o lardo)</li>
+                        <li>q.b. pecorino o canestrato pugliese</li>
+                        <li>q.b. prezzemolo</li>
+                        <li>q.b. aglio</li>
+                        <li>q.b. pepe nero</li>
+                    </ul>
+
+                    <p>Per il sugo:</p>
+
+                    <ul>
+                        <li>1l passata di pomodoro</li>
+                        <li>1 cipolla</li>
+                        <li>2 foglie di alloro</li>
+                        <li>q.b. vino bianco (o rosso)</li>
+                        <li>q.b. sale fino</li>
+                        <li>q.b. olio extravergine d’oliva</li>
+                    </ul>
+                </div>
+
+            </article>
+
+            <article>
+
+                <h3>Panzerotti fritti</h3>
+
+                <a href="https://ricette.giallozafferano.it/Panzerotti-calzoni-fritti.html">
+                    <img src="./media/panzerotti.jpg" alt="immagine piatto di panzerotti fritti">
+                </a>
+
+                <p>Calzoni ripieni di pomodoro e mozzarella, fritti fino a doratura.</p>
+
+                <div>
+                    <h4>INGREDIENTI</h4>
+
+                    <p>Per 8 panzerotti:</p>
+
+                    <ul>
+                        <li>Farina 00 250 g</li>
+                        <li>Farina Manitoba 250 g</li>
+                        <li>Acqua tiepida 285 g</li>
+                        <li>Olio extravergine d'oliva 10 g</li>
+                        <li>Lievito di birra fresco 8 g</li>
+                        <li>Zucchero 5 g</li>
+                        <li>Sale fino 10 g</li>
+                    </ul>
+
+                    <p>Per il ripieno:</p>
+
+                    <ul>
+                        <li>Fiordilatte 250 g</li>
+                        <li>Passata di pomodoro 200 g</li>
+                        <li>Origano 1 cucchiaino</li>
+                        <li>Olio extravergine d'oliva 1 cucchiaio</li>
+                        <li>Sale fino 1 cucchiaino</li>
+                    </ul>
+
+                    <p>Per friggere:</p>
+
+                    <ul>
+                        <li>Olio di semi q.b.</li>
+                    </ul>
+                </div>
+
+            </article>
+
+        </section>
+        <!-- FINE SECTION -->
+
+        <br>
+
+        <!-- INIZIO FORM -->
+        <div class="img-back">
+            <h3 class="back-yellow">E ora tocca a te.. inserisci la tua ricetta preferita!</h3>
+        </div>
+
+<br>
+
+        <form class="text-allined">
+
+            <div>
+                <label for="name">Nome</label>
+                <input type="text" placeholder="Nome" required id="name">
+
+                <label for="surname">Cognome</label>
+                <input type="text" placeholder="Cognome" required id="surname">
+
+                <label for="email">Email</label>
+                <input type="text" placeholder="mario.rossi@gmail.com" required id="email">
+            </div>
+
+            <br>
+
+            <div>
+                <textarea rows="10" cols="30" id="recipe">Scrivi la tua ricetta!</textarea>
+            </div>
+
+            <div>
+                <button type="submit">INVIA</button>
+            </div>
+
+        </form>
+        <!-- FINE FORM -->
+
+    </main>
+
+    <!-- INIZIO FOOTER -->
+    <footer>
+        <p><strong>Contatti: </strong></p>
+        <p>
+            <strong>P. Iva: </strong>6577646437383939 /
+            <strong>Ci trovi in: </strong>Via delle vecchie case, 25 (Brindisi) /
+            <strong>Telefono: </strong>3473638290
+        </p>
+
+        <a href="">Lavora con noi</a>
+    </footer>
+    <!-- FINE FOOTER -->
+
+</body>
+</html>

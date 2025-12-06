@@ -1,0 +1,104 @@
+*{
+    background-color: beige;
+}
+
+p{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.text-red{
+    color: rgb(12, 12, 12);
+}
+
+#text-yellow{
+    color: rgb(197, 197, 12);
+}
+
+ul > li{
+    color: rgb(2, 2, 104);
+    list-style-type: none;
+}
+
+article h4{
+    color: brown;
+}
+
+ h3, h4{
+    font-weight: 1500;
+    background-color: white;
+ }
+
+ h4{
+color: red;
+ }
+
+ article{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+ }
+ 
+article > p{
+    background-color: antiquewhite;
+}
+
+.back-yellow{
+    background-color: rgb(241, 241, 13);
+    color: black;
+}
+
+h4{
+    color: #800020 !important
+}
+
+h3{
+    color: rgb(224, 224, 74);
+}
+
+
+.img-back{
+    background-image: url(./media/Ingredienti_base_della_la_cucina_italiana.jpg);
+    background-repeat:no-repeat;
+    background-position:left top;
+    background-size:cover;
+    height: 200px;
+    width: 100%;
+   
+}
+
+h1, h3{
+    font-weight: 800;
+    text-align: center;
+}
+
+h4{
+    font-weight: 400;
+text-align: center;
+}
+
+p{
+    font-style: oblique;
+   font-size: 20px;
+}
+
+a{
+    text-decoration: none;
+}
+
+article, header, main{
+    text-align: center;
+}
+
+.text-allined{
+    text-align: left;
+}
+
+
+button{
+    background-color: black;
+    color: antiquewhite;
+}
+
+button:hover{
+    background-color: yellow;
+    color: black;
+}
+
